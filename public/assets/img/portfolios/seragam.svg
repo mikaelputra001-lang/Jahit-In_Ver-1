@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F5E9D2"/>
+  <g fill="none" stroke="#482326" opacity=".13">
+    <circle cx="680" cy="110" r="150"/>
+    <circle cx="110" cy="490" r="120"/>
+  </g>
+  <g stroke="#482326" stroke-width="2.4" stroke-linejoin="round">
+    <g transform="translate(150 130) scale(.82)">
+      <path d="M110 40l50-30h60l50 30 38 84-48 20-18-30v226H90V114l-18 30-48-20 38-84z" fill="#482326"/>
+      <path d="M170 10c0 28 14 44 30 44s30-16 30-44" fill="#F5E9D2"/>
+      <path d="M200 30v280" opacity=".35"/>
+      <circle cx="200" cy="120" r="4" fill="#D9A441"/>
+      <circle cx="200" cy="150" r="4" fill="#D9A441"/>
+    </g>
+    <g transform="translate(380 230) scale(.58)">
+      <path d="M110 40l50-30h60l50 30 38 84-48 20-18-30v226H90V114l-18 30-48-20 38-84z" fill="#D9A441"/>
+      <path d="M170 10c0 28 14 44 30 44s30-16 30-44" fill="#F5E9D2"/>
+      <path d="M200 30v280" opacity=".35"/>
+      <circle cx="200" cy="120" r="4" fill="#482326"/>
+      <circle cx="200" cy="150" r="4" fill="#482326"/>
+    </g>
+  </g>
+</svg>

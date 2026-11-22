@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------
+# Secrets & environment
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------------------------------------------------------------
+# Dependencies & build tools
+# ---------------------------------------------------------------
+/vendor/
+/node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+composer.phar
+
+# ---------------------------------------------------------------
+# Uploaded and private user data
+# Never commit customer measurements, identity documents,
+# reference photos, chat exports, or production uploads.
+# ---------------------------------------------------------------
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/portfolios/
+!/public/uploads/portfolios/.gitkeep
+!/public/uploads/progress/
+!/public/uploads/progress/.gitkeep
+!/public/uploads/references/
+!/public/uploads/references/.gitkeep
+!/public/uploads/reviews/
+!/public/uploads/reviews/.gitkeep
+
+/storage/private/*
+!/storage/private/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# ---------------------------------------------------------------
+# Local database dumps / backups (may contain personal data)
+# ---------------------------------------------------------------
+/database/*.sql.gz
+/database/*.dump
+/database/backups/
+*.sqlite
+*.sqlite3
+
+# ---------------------------------------------------------------
+# Runtime & tooling
+# ---------------------------------------------------------------
+/storage/cache/*
+!/storage/cache/.gitkeep
+/tests/.tmp/
+.phpunit.result.cache
+.phpunit.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

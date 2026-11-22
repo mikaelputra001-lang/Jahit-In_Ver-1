@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F5E9D2"/>
+  <g fill="none" stroke="#482326" opacity=".14">
+    <circle cx="700" cy="100" r="150"/>
+    <circle cx="700" cy="100" r="105" stroke-dasharray="4 9"/>
+    <circle cx="110" cy="520" r="130"/>
+  </g>
+  <ellipse cx="400" cy="520" rx="190" ry="22" fill="#482326" opacity=".08"/>
+  <g stroke="#482326" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M300 175l62-44h76l62 44 48 86-66 30-20-32v232H338V259l-20 32-66-30 48-86z" fill="#482326"/>
+    <path d="M362 131c0 32 17 50 38 50s38-18 38-50" fill="#F5E9D2"/>
+    <path d="M338 259l-20 32-66-30" fill="#3B1C1E"/>
+    <path d="M462 259l20 32 66-30" fill="#3B1C1E"/>
+    <path d="M400 140v320" fill="none" opacity=".4"/>
+    <path d="M370 208l30-28 30 28-30 26z" fill="#D9A441" stroke-width="1.6"/>
+  </g>
+  <g fill="#D9A441">
+    <circle cx="400" cy="292" r="4"/>
+    <circle cx="400" cy="330" r="4"/>
+    <circle cx="400" cy="368" r="4"/>
+    <circle cx="400" cy="406" r="4"/>
+  </g>
+  <g fill="#482326" opacity=".6">
+    <path d="M258 430h284v3H258z"/>
+  </g>
+</svg>
